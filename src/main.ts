@@ -518,10 +518,12 @@ function startLearning(): void {
     <div class="learning-screen screen">
       <div class="learning-header"><button class="icon-button" id="leave-learning" type="button" aria-label="Salir al inicio">←</button><span>${escapeHtml(profile.name)}</span>${soundButton()}</div>
       <div class="learning-session-top"><span class="eyebrow">APRENDE A TU RITMO</span><strong id="learning-count"></strong></div>
-      <div class="learning-question-card"><span>¿Cuánto es?</span><strong id="learning-question"></strong></div>
       <form id="learning-answer-form" class="learning-answer-form">
-        <label for="learning-answer">Escribe el resultado de memoria</label>
-        <input id="learning-answer" type="text" inputmode="numeric" maxlength="3" autocomplete="off" aria-describedby="learning-error" />
+        <label id="learning-answer-label" for="learning-answer">Escribe el resultado de memoria</label>
+        <div class="learning-answer-row">
+          <span class="learning-inline-question" id="learning-inline-question"></span>
+          <input id="learning-answer" type="text" inputmode="numeric" maxlength="3" autocomplete="off" aria-labelledby="learning-answer-label learning-inline-question" aria-describedby="learning-error" />
+        </div>
         <p id="learning-error" class="form-error" aria-live="polite"></p>
         <button class="primary-button" type="submit">Comprobar</button>
       </form>
@@ -555,7 +557,7 @@ function renderLearningQuestion(): void {
   learning.phase = 'question';
   learning.hintShown = false;
   root.querySelector<HTMLElement>('#learning-count')!.textContent = `${learning.index + 1} de ${learning.queue.length}`;
-  root.querySelector<HTMLElement>('#learning-question')!.textContent = `${fact.table} × ${fact.multiplier}`;
+  root.querySelector<HTMLElement>('#learning-inline-question')!.textContent = `${fact.table} × ${fact.multiplier} =`;
   root.querySelector<HTMLInputElement>('#learning-answer')!.value = '';
   root.querySelector<HTMLElement>('#learning-error')!.textContent = '';
   root.querySelector<HTMLElement>('#learning-hint')!.hidden = true;

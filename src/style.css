@@ -228,12 +228,11 @@ h2 { font-size: clamp(1.05rem, 3vw, 1.35rem); margin-bottom: 10px; }
 .learning-header span { max-width: 65%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #245f63; font-weight: 700; }
 .learning-session-top { display: flex; align-items: center; justify-content: space-between; width: min(100%, 520px); gap: 12px; margin-top: clamp(22px, 5vh, 55px); color: #286b74; }
 .learning-session-top strong { padding: 6px 10px; border-radius: 10px; background: #fff9e8; white-space: nowrap; }
-.learning-question-card { display: flex; flex-direction: column; align-items: center; justify-content: center; width: min(100%, 520px); min-height: 145px; margin: 15px 0 20px; border: 4px solid white; border-radius: 25px; background: #fffaf0f2; box-shadow: 0 7px 0 #56a6ac, 0 10px 24px #49879455; }
-.learning-question-card span { color: #5185a0; font-weight: 650; }
-.learning-question-card strong { color: #e87570; font-size: clamp(3rem, 10vw, 4.4rem); line-height: 1.1; }
-.learning-answer-form, .learning-feedback { display: flex; flex-direction: column; align-items: center; width: min(100%, 520px); padding: 18px; border: 3px solid #fff; border-radius: 22px; background: #ffffffed; box-shadow: 0 5px 0 #78b8b7; text-align: center; }
+.learning-answer-form, .learning-feedback { display: flex; flex-direction: column; align-items: center; width: min(100%, 520px); margin-top: 15px; padding: 18px; border: 3px solid #fff; border-radius: 22px; background: #ffffffed; box-shadow: 0 5px 0 #78b8b7; text-align: center; }
 .learning-answer-form label { font-size: 1.15rem; font-weight: 700; }
-.learning-answer-form input { width: 140px; height: 70px; margin: 12px 0; border: 3px solid #9fcfc7; border-radius: 16px; background: #fff; color: #233b5a; font-size: 2.2rem; font-weight: 700; text-align: center; }
+.learning-answer-row { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; margin: 12px 0; }
+.learning-inline-question { flex: none; color: #d65c5f; font-size: clamp(1.45rem, 6vw, 2rem); font-weight: 700; white-space: nowrap; }
+.learning-answer-form input { width: clamp(98px, 31vw, 140px); height: 70px; min-width: 0; margin: 0; border: 3px solid #9fcfc7; border-radius: 16px; background: #fff; color: #233b5a; font-size: 2.2rem; font-weight: 700; text-align: center; }
 .learning-answer-form .primary-button, .learning-feedback .primary-button { margin-top: 7px; }
 .learning-help { margin-top: 15px; font-size: 1.05rem; }
 .learning-hint { width: min(100%, 520px); margin-top: 10px; padding: 15px; border: 3px solid white; border-radius: 16px; background: #fff4d6; color: #654c26; font-size: 1.12rem; line-height: 1.45; text-align: center; }
